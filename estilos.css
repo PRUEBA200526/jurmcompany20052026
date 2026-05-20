@@ -1,0 +1,285 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: linear-gradient(90deg, #29245C, #1d1945);
+    color: white;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: white;
+    padding: 5px;
+    transition: 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.08);
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(241,145,1,0.9),
+        rgba(241,145,1,0.9)
+    );
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h3 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.hero p {
+    font-size: 18px;
+    margin-top: 10px;
+    opacity: 0.95;
+}
+
+.descripcion {
+    padding: 20px;
+    background: white;
+    text-align: center;
+}
+
+.menu {
+    background: #29245C;
+    padding: 12px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #F19101;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    color: #29245C;
+}
+
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    width: 260px;
+    background: white;
+    border-radius: 10px;
+    margin: 15px;
+    padding: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    background: #ddd;
+    border-radius: 8px;
+}
+
+.precio {
+    color: #F19101;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.card a {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    background: #F19101;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.card a:hover {
+    background: #cc7700;
+}
+
+.codigo {
+    font-size: 12px;
+    color: gray;
+}
+
+.contacto-fijo {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #29245C;
+}
+
+.contacto-fijo a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contacto-fijo a:hover {
+    background: #F19101;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    background: #F19101;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #cc7700;
+}
+
+.proximamente {
+    text-align: center;
+    padding: 30px;
+    color: #29245C;
+    font-weight: bold;
+}
+
+.beneficios {
+    display: flex;
+    justify-content: space-around;
+    background: white;
+    padding: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .beneficios {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+.tiktok {
+    background: #29245C;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 30px;
+}
+
+.tiktok h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.tiktok p {
+    margin-bottom: 20px;
+}
+
+.tiktok a {
+    display: inline-block;
+    background: #F19101;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tiktok a:hover {
+    background: #cc7700;
+    transform: scale(1.05);
+}
+.redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.redes a {
+    display: inline-block;
+    background: #F19101;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+    box-shadow: 0px 4px 12px rgba(241,145,1,0.4);
+}
+
+.redes a:hover {
+    background: white;
+    color: #29245C;
+    transform: translateY(-3px);
+}
+
+.video-presentacion {
+    text-align: center;
+    padding: 50px 20px;
+    background: white;
+}
+
+.video-presentacion h2 {
+    color: #29245C;
+    margin-bottom: 10px;
+}
+
+.video-presentacion p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.video-presentacion video {
+    width: 90%;
+    max-width: 950px;
+    border-radius: 15px;
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.2);
+}
